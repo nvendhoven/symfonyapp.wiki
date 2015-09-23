@@ -2,3 +2,13 @@
 * Creating a Page: Route and Controller
 * Creating a JSON Response
 * Dynamic URL Patterns: /lucky/number/{count}
+  
+  
+[Controller](https://symfony.com/doc/current/book/controller.html)
+* Redirecting
+* Rendering Templates
+* Managing Errors and 404 Pages
+
+
+[Doctrine](https://symfony.com/doc/current/book/doctrine.html)
+[Form](https://symfony.com/doc/current/book/forms.html)
