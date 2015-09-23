@@ -20,5 +20,5 @@
 [How to Send an Email](https://symfony.com/doc/current/cookbook/email/email.html)
 
 ## PHP The Right Way
-[The Basics](http://www.phptherightway.com/pages/The-Basics.html)
+[The Basics](http://www.phptherightway.com/pages/The-Basics.html)  
 [Design Patterns](http://www.phptherightway.com/pages/Design-Patterns.html)
