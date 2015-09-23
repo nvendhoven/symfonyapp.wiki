@@ -10,5 +10,5 @@
 * Managing Errors and 404 Pages
 
 
-[Doctrine](https://symfony.com/doc/current/book/doctrine.html)
+[Doctrine](https://symfony.com/doc/current/book/doctrine.html)  
 [Form](https://symfony.com/doc/current/book/forms.html)
